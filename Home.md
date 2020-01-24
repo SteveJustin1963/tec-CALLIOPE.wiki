@@ -1,4 +1,4 @@
-Welcome to the tec-Calliope wiki!
+Welcome to the tec-CALLIOPE wiki!
 
 ## Title
 
